@@ -64,7 +64,10 @@ or
 ## Contributing
 If you'd like to contribute to this project, feel free to submit pull requests or open issues. We welcome your ideas and improvements! 
 
-## License
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+<!-- licence:start -->
+## Licence
 
----
+- **Authorship:** Written by Prem Dharshan D with Thithiksha.
+- **Licence:** [GPL-3.0-only](LICENSE). Copyright © 2024 Prem Dharshan D and contributors. “Prem Dharshan D™”, “DPD™” and “EWhizard™” are unregistered trademarks of Prem Dharshan D.
+- Details: [`NOTICE.md`](NOTICE.md)
+<!-- licence:end -->
